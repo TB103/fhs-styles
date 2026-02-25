@@ -1,0 +1,30 @@
+/* FHS Custom Theme for PetPoint */
+body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif !important; background-color: #ffffff !important; }
+
+/* The Pet Cards */
+.list-animal-info-block {
+    border: 2px solid #1B365D !important; /* Navy Border */
+    border-radius: 15px !important;
+    padding: 15px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+}
+
+/* Pet Names */
+.list-animal-name a {
+    color: #1B365D !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    font-size: 20px !important;
+}
+
+/* Red Action Buttons */
+.list-animal-details a, button, .view-button {
+    background-color: #D52B1E !important; /* Crimson Red */
+    color: white !important;
+    padding: 8px 20px !important;
+    border-radius: 8px !important;
+    text-transform: uppercase !important;
+    font-weight: bold !important;
+}
